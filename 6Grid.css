@@ -1,0 +1,98 @@
+/* ✅ Definition of CSS Grid:
+CSS Grid Layout is a two-dimensional layout system for the web.
+It allows you to design web pages using rows and columns, making complex layouts easier and more flexible.
+Grid divides the container into rows and columns, where items can be placed precisely using grid lines or areas.
+
+🔹 Key Points About CSS Grid:
+Two-Dimensional: Controls both rows and columns simultaneously.
+Explicit Grid: Define rows and columns with sizes.
+Implicit Grid: Automatically creates rows or columns as needed.
+Grid Items Placement: Place items by grid lines, spans, or named areas.
+Flexible Sizing: Use fixed, flexible (fr), auto, and minmax sizing.
+Alignment Controls: Align grid container and items along rows and columns.
+Supports Nested Grids: Grids can contain other grids inside items.
+
+🕒 When to Use CSS Grid:
+Complex Layouts: For full page or component layouts with rows and columns.
+Precise Placement: When you want to place items exactly in a grid.
+Responsive Design: Creating flexible, adaptive layouts.
+Overlapping Items: Layer or overlap grid items easily.
+Replacing Older Techniques: Instead of floats or positioning hacks.
+
+✅ Why to Use CSS Grid:
+Simplifies Layouts: Reduces complexity in layout CSS.
+Responsive Control: Easily create adaptable designs.
+Improves Readability: Clear code for layout structure.
+Better Browser Support: Supported by all modern browsers.
+Powerful Features: Enables complex visual structures effortlessly.
+
+*/
+
+
+
+
+.grid-item {
+
+
+    /* Define columns and their sizes */
+    grid-template-columns: repeat(3, 1fr);           /* Define 3 equal columns */
+    grid-template-columns: 100px 1fr 2fr;            /* Define columns with fixed and flexible sizes */
+    grid-template-columns: auto auto auto;           /* Define 3 columns sized automatically based on content */
+
+    /* Define rows and their sizes */
+    grid-template-rows: repeat(2, 1fr);              /* Define 2 equal rows */
+    grid-template-rows: 50px auto 100px;             /* Define rows with fixed and automatic sizes */
+    grid-template-rows: auto auto auto;              /* Define 3 rows sized automatically based on content */
+
+    /* Define named grid areas */
+    grid-template-areas:
+        "header header header"                       /* Define 'header' area spanning 3 columns in first row */
+        "sidebar main main"                          /* Define 'sidebar' area in first column and 'main' area spanning next 2 columns in second row */
+        "footer footer footer";                      /* Define 'footer' area spanning all 3 columns in third row */
+
+    /* Set gaps between columns and rows */
+    grid-column-gap: 20px;                           /* Gap between columns */
+    grid-row-gap: 10px;                              /* Gap between rows */
+    gap: 15px 25px;                                  /* Row gap 15px, column gap 25px (shorthand) */
+
+    /* Placement of grid items */
+    grid-column-start: 1;                            /* Start item at column line 1 */
+    grid-column-end: 3;                              /* End item before column line 3 */
+    grid-row-start: 1;                               /* Start item at row line 1 */
+    grid-row-end: 2;                                 /* End item before row line 2 */
+
+    /* Shorthand for grid placement */
+    grid-column: 1 / 3;                              /* Start at column 1, end before column 3 */
+    grid-row: 1 / span 2;                            /* Start at row 1 and span 2 rows */
+
+    /* Span keywords */
+    grid-column: span 2;                             /* Span 2 columns from current position */
+    grid-row: span 3;                                /* Span 3 rows from current position */
+
+    /* Align individual items inside their grid cell */
+    justify-self: start;                             /* Align to left of cell */
+    justify-self: center;                            /* Center horizontally in cell */
+    justify-self: end;                               /* Align to right */
+    justify-self: stretch;                           /* Default: stretch to fit cell width */
+
+    align-self: start;                               /* Align to top of cell */
+    align-self: center;                              /* Center vertically */
+    align-self: end;                                 /* Align to bottom */
+    align-self: stretch;                             /* Default: stretch to fit cell height */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

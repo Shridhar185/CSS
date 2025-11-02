@@ -1,0 +1,99 @@
+/* ✅ Definition of CSS Media Queries:
+CSS Media Queries allow you to apply CSS styles conditionally based on the characteristics of the device or viewport.
+They are essential for creating responsive designs that adapt to different screen sizes, orientations, and resolutions.
+
+🔹 Key Points About Media Queries:
+- Enables Responsive Design: Apply different styles for mobiles, tablets, desktops, etc.
+- Device Awareness: Detect features like width, height, orientation, resolution, aspect ratio.
+- Logical Operators: Combine conditions with AND, OR, NOT.
+- Media Types: Target different media such as screen, print, speech, etc.
+- Dynamic Changes: Respond to viewport changes like resizing or device rotation.
+
+🕒 When to Use Media Queries:
+- Adjust layout on small vs large screens.
+- Change font sizes for readability on mobiles.
+- Hide or show elements on specific devices.
+- Switch navigation styles between desktop and mobile.
+- Optimize for print media separately.
+
+✅ Why Use Media Queries:
+- Improve usability on all devices.
+- Create adaptive and flexible web designs.
+- Control CSS behavior per device capability.
+- Provide optimized content and styles.
+*/
+
+
+
+
+.Box1{
+
+/* Media Query Syntax */
+@media media-type and (media-feature) {
+  /* CSS rules here apply only if conditions are true */
+}
+
+/* Common Media Types */
+@media screen { ... }              /* For screens (computers, tablets, phones) */
+@media print { ... }               /* For printers */
+@media speech { ... }              /* For screen readers */
+
+/* Common Media Features and Properties */
+
+/* Width and Height */
+min-width: 600px;                 /* Minimum viewport width */
+max-width: 1024px;                /* Maximum viewport width */
+min-height: 400px;                /* Minimum viewport height */
+max-height: 800px;                /* Maximum viewport height */
+
+/* Device Width and Height */
+min-device-width: 320px;          /* Minimum device screen width */
+max-device-width: 1920px;         /* Maximum device screen width */
+min-device-height: 480px;         /* Minimum device screen height */
+max-device-height: 1080px;        /* Maximum device screen height */
+
+/* Orientation */
+orientation: portrait;            /* Device is in portrait mode (tall) */
+orientation: landscape;           /* Device is in landscape mode (wide) */
+
+/* Aspect Ratio */
+aspect-ratio: 16/9;              /* Ratio of width to height */
+min-aspect-ratio: 4/3;           /* Minimum aspect ratio */
+max-aspect-ratio: 21/9;          /* Maximum aspect ratio */
+
+/* Resolution */
+min-resolution: 2dppx;            /* Minimum resolution (dots per pixel) */
+max-resolution: 300dpi;           /* Maximum resolution (dots per inch) */
+
+/* Color */
+color: 8;                       /* Number of bits per color component */
+min-color: 4;                   /* Minimum number of bits per color component */
+
+/* Pointer and Hover Capabilities */
+pointer: fine;                  /* Device has a precise pointer (mouse) */
+pointer: coarse;                /* Device has a coarse pointer (touch) */
+hover: hover;                   /* Device supports hover */
+hover: none;                    /* Device does not support hover */
+
+/* Any and Not */
+@media not screen and (max-width: 600px) { ... }   /* Negates a media query */
+@media screen and (max-width: 600px), print { ... } /* Multiple media types */
+
+/* Example Usage */
+@media screen and (max-width: 768px) {
+  body {
+    background-color: lightblue;
+  }
+}
+
+/* Shorthand combining multiple features */
+@media (min-width: 600px) and (orientation: landscape) {
+  /* Styles for landscape screens wider than 600px */
+}
+
+
+
+
+
+
+}

@@ -1,0 +1,82 @@
+/* ✅ Definition of CSS Animations:
+CSS Animations allow elements to change from one style to another gradually and repeatedly over time.
+Unlike transitions, animations can have multiple keyframes and loop indefinitely or for a set number of times.
+They enable complex sequences of style changes without JavaScript by defining keyframes that specify styles at various points in the animation timeline.
+
+🔹 Key Points About CSS Animations:
+Multiple Keyframes: Animate through multiple intermediate steps, not just start/end.
+Control Over Timing: You can set duration, delay, iteration count, direction, and fill modes.
+Looping: Animations can repeat infinitely or a set number of times.
+More Powerful Than Transitions: Useful for complex or continuous motion effects.
+Event-Driven or Auto-Play: Animations can run automatically or be triggered by CSS classes.
+Better Control: Pause, play, reverse, and speed changes are possible with CSS or JS.
+Requires @keyframes Rule: Define the stages of the animation with keyframes.
+
+🕒 When to Use CSS Animations:
+Loading Indicators: Spinners or progress animations.
+Attention Grabbers: Bouncing, shaking, or color changes to highlight elements.
+Background Effects: Moving gradients, parallax, or other decorative effects.
+Complex UI Effects: Animations involving multiple steps or repeated motion.
+Auto-running Animations: Animations that start automatically without user action.
+Transitions that need repetition or sequences beyond two states.
+
+✅ Why to Use CSS Animations:
+Enhances UI Interactivity: Makes the interface more lively and engaging.
+Guides User Attention: Directs focus where needed.
+Improves Feedback: Shows progress or changes clearly.
+Adds Visual Interest: Provides smooth and rich motion effects.
+Performs Well: Optimized in modern browsers and can leverage GPU acceleration.
+Reduces JavaScript: Complex animations without scripting.
+
+*/
+
+/* Example of animation properties in CSS */
+.box {
+
+    /* Define the animation name linked to @keyframes */
+    animation-name: slidein;                        /* Name of the animation to apply */
+
+    /* Define how long the animation takes to complete one cycle */
+    animation-duration: 2s;                         /* Runs for 2 seconds */
+
+    /* Define how many times the animation repeats */
+    animation-iteration-count: infinite;            /* Loop indefinitely */
+    animation-iteration-count: 1;                   /* Run once */
+
+    /* Define the timing function (speed curve) */
+    animation-timing-function: ease-in-out;         /* Smooth acceleration and deceleration */
+    animation-timing-function: linear;              /* Constant speed */
+
+    /* Define delay before the animation starts */
+    animation-delay: 0s;                            /* Start immediately */
+    animation-delay: 1s;                            /* Start after 1 second */
+
+    /* Control animation direction */
+    animation-direction: normal;                    /* Play forward */
+    animation-direction: reverse;                   /* Play backward */
+    animation-direction: alternate;                 /* Alternate forward and backward */
+
+    /* Control animation play state */
+    animation-play-state: running;                  /* Animation plays */
+    animation-play-state: paused;                   /* Animation is paused */
+
+    /* Fill mode controls styles before/after animation */
+    animation-fill-mode: none;                      /* No styles applied before/after */
+    animation-fill-mode: forwards;                  /* Retain end styles after animation */
+    animation-fill-mode: backwards;                 /* Apply start styles during delay */
+    animation-fill-mode: both;                      /* Apply both before and after */
+
+    /* Shorthand for all animation properties */
+    animation: slidein 2s ease-in-out 1s infinite alternate forwards;
+    /* animation-name duration timing-function delay iteration-count direction fill-mode */
+}
+
+/* Example keyframes */
+@keyframes slidein {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}

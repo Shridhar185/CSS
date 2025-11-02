@@ -1,0 +1,233 @@
+/* 
+
+CSS = Cascading Style Sheets
+It controls the style and layout of HTML elements
+Helps change colors, fonts, spacing, positioning, etc. 
+
+
+
+
+CSS Syntax__________________
+selector {
+  property: value;
+}
+Example ____________________
+h1 {
+  color: red;
+  font-size: 24px;
+}
+
+
+
+
+
+
+
+
+
+Types of CSS_______________________________________________________________________
+There are 3 main types of CSS based on how the styles are applied to HTML.
+
+1.Inline CSS: CSS is written directly inside an HTML tag using the style attribute.
+Useful for quick, one-time styling
+Not recommended for large projects
+
+Example___________________       
+<p style="color: blue; font-size: 18px;">This is inline styled text</p>
+
+
+2.Internal CSS: CSS is written inside a <style> tag within the <head> section of the HTML file.
+Best for styling a single HTML page
+Not reusable across multiple pages
+
+Example___________________
+<style>
+    h1 {
+      color: green;
+      text-align: center;
+    }
+</style>
+
+
+3.External CSS: CSS is written in a separate .css file and linked to the HTML using a <link> tag.
+Ideal for larger projects
+Styles can be reused across multiple HTML pages
+
+Linking a CSS file in HTML file___________
+<head>
+  <link rel="stylesheet" href="styles.css">
+</head>
+In style.css file____________
+body {
+  background-color: #f0f0f0;
+}
+h1 {
+  color: navy;
+}
+
+
+
+
+
+
+
+
+
+
+CSS Selectors_______________________________________________________________________
+CSS Selectors are used to target HTML elements so you can apply styles to them.
+
+1. Universal Selector (*) : Selects all HTML elements on the page.
+Used for applying a common style to every element (e.g., resetting default styles).
+Example____________________________
+* {
+  margin: 0;
+  padding: 0;
+}
+
+2. Type Selector : Selects elements by tag name (e.g., p, h1, div).
+Used when you want to style all elements of a certain type.
+Example____________________________
+p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+ 
+3. Class Selector (.classname) : Selects all elements with a specific class.
+Used when multiple elements share the same style but different tags.
+Example____________________________
+In HTML_______________________
+<div class="card">Card 1</div>
+<p class="card">Card 2</p>
+In CSS_______________________
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+4. ID Selector (#idname) : Selects a single unique element with a specific ID.
+Used for styling one specific element.
+Example____________________________
+In HTML_______________________
+<h1 id="main-heading">Welcome</h1>
+In CSS_______________________
+#main-heading {
+  text-align: center;
+}
+
+5. Group Selector (A, B) : Selects multiple elements together.
+Used to apply the same style to different selectors.
+Example____________________________
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+}
+
+6. Descendant Selector (A B) : Selects B elements that are inside A.
+Used when you want to style elements only when they are inside a specific parent.
+Example____________________________
+nav ul {
+  list-style-type: none;
+}
+
+7. Attribute Selector ([attr=value]) : Selects elements with a specific attribute or value.
+Used for targeting elements based on attribute content like input types or links.
+Example____________________________
+input[type="text"] {
+  border: 1px solid black;
+}
+
+8. Pseudo-class Selector (:pseudo-class) : Applies styles based on element state or position.
+Used for interactivity (e.g., hover, focus) and positioning (e.g., first-child).
+Example____________________________
+a:hover {
+  color: orange;
+}
+li:first-child {
+  background-color: lightgray;
+}
+
+9. Pseudo-element Selector (::pseudo-element) : Styles specific parts of elements (e.g., first line, first letter).
+Used for partial styling like adding icons, animations, highlights, etc.
+Example____________________________
+p::first-line {
+  font-weight: bold;
+}
+p::first-letter {
+  font-size: 200%;
+  color: red;
+}
+
+
+
+/* 
+________________________________________________________________
+CSS Links : links can be styled in many different ways.
+a:link - a normal, unvisited link
+a:visited - a link the user has visited
+a:hover - a link when the user mouses over it
+a:active - a link the moment it is clicked
+
+______________________
+unvisited link
+a:link {
+  color: red;
+}
+
+visited link
+a:visited {
+  color: green;
+}
+
+mouse over link 
+a:hover {
+  color: black;
+}
+
+selected link
+a:active {
+  color: blue;
+}
+
+combining above
+a:link, a:visited {  
+  color: black;
+}
+
+______________________
+
+
+
+
+
+
+
+ css combinators\
+
+ list items 
+ specificity
+@keyframes
+calc
+clamp
+
+blend
+will change 
+
+peudo lement and pseudo classes 
+user definesss variables
+
+
+
+
+
+
+
+
+
+*/
+
+
+
+
+
+
+

@@ -1,0 +1,42 @@
+/* ABSOLUTE UNITS : Fixed sizes - not responsive to screen size */
+
+.Box {
+    width: 200px;       /* Pixels: standard screen units */
+    width: 5cm;         /* Centimeters: print-friendly, not ideal for screens */
+    width: 50mm;        /* Millimeters */
+    width: 2in;         /* Inches (1in = 96px) */
+    font-size: 12pt;    /* Points (1pt = 1/72in) */
+    font-size: 1pc;     /* Picas (1pc = 12pt) */
+}
+
+
+
+
+/* RELATIVE UNITS : Sizes that adapt based on parent, root, or viewport */
+
+.Box {
+    /* ---------------- Font-relative Units ---------------- */
+
+    /* The default text size in browsers is 16px. So, the default size of 1em is 16px. */
+    font-size: 2em;      /* 2 times the font size of the parent element */
+    padding: 1em;        /* Padding equals current font size of this element */
+
+    font-size: 1rem;     /* Font size equals the root element's font size (usually 16px) */
+    margin: 1rem;        /* Margin equals the root font size (1rem = 16px by default) */
+
+    font-size:5vw;       /* Responsive Font Size Related to width */
+    font-size: 1ch;      /* Width equal to the width of the "0" character in current font */
+    line-height: 2ex;    /* Line height = 2 times the height of lowercase "x" in font */
+
+
+    /* ---------------- Viewport-relative Units ---------------- */
+
+    width: 50%;          /* 50% of the parent element's width will be taken */
+    height: 30%;         /* 30% of the parent element's height will be taken */
+
+    width: 60vw;         /* "viewport width"  60% of the viewport (browser window) width will be taken */
+    height: 40vh;        /* "viewport height" 40% of the viewport (browser window) height will be taken */
+
+    width: 10vmin;       /* 10% of the smaller value between viewport width and height */
+    height: 10vmax;      /* 10% of the larger value between viewport width and height */
+}

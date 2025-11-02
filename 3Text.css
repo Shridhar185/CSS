@@ -1,0 +1,64 @@
+/* --- Typography and Text Styling --- */
+
+.text-box {
+
+    /* 1. Font Family, Font Style */
+    font-family: Arial, sans-serif;        /* Arial font; if not available, use any sans-serif font */
+    font-style: normal;                    /* normal = regular text */
+    font-style: italic;                    /* italicizes the text */
+
+
+    /* 2. Font Size - size of the text */
+    font-size: 16px;                       /* 16 pixels fixed size */
+    font-size: 1.5em;                      /* 1.5 times the size of the parent element's font size */
+    font-size: 1rem;                       /* Equal to the root element's font size (usually 16px by default) */
+
+    /* 3. Font Weight - thickness of the text (scale from 100 to 900) */
+    font-weight: normal;                   /* Normal weight, equal to 400 */
+    font-weight: bold;                     /* Bold weight, equal to 700 */
+    font-weight: 700;                      /* Numeric value for bold (scale: 100=thin, 400=normal, 700=bold, 900=black) */
+
+
+
+
+    /* 4. Line Height - space between lines */
+    line-height: 1.5;                      /* 1.5 times the font size, scales automatically */
+    line-height: 24px;                     /* Fixed height of 24 pixels between lines */
+
+    
+    /* 5. Text Align - alignment of the text */
+    text-indent: 20px;                     /* Indents(move right) the first line of a paragraph by 20 pixels */
+    text-align: left;                      /* Aligns text to the left side (default) */
+    text-align: center;                    /* Centers the text horizontally */
+    text-align: right;                     /* Aligns text to the right side */
+    text-align: justify;                   /* Stretches text to fill the container width evenly */
+
+    /* 6. Text Decoration - decoration styles on text */
+    text-decoration: none;                 /* No underline, line-through, or overline */
+    text-decoration: underline;            /* Adds an underline below the text */
+    text-decoration: line-through;         /* Draws a line through the middle of the text */
+    text-decoration: overline;             /* Draws a line above the text */
+
+    /* 7. Letter Spacing - space between characters */
+    letter-spacing: normal;                /* Default spacing between letters */
+    letter-spacing: 2px;                   /* Adds 2 pixels of space between each letter */
+
+
+    /* 8. Word Spacing - space between words */
+    word-spacing: normal;                  /* Default spacing between words */
+    word-spacing: 5px;                     /* Adds 5 pixels of space between each word */
+
+    /* 9. Text Transform - changes the case of text */
+    text-transform: none;                  /* Keeps text as it is */
+    text-transform: uppercase;             /* Converts all letters to uppercase */
+    text-transform: lowercase;             /* Converts all letters to lowercase */
+    text-transform: capitalize;            /* Capitalizes the first letter of each word */
+
+
+    /* 10. Color - text color */
+    color: #222222;                                 /* Dark grey color for text */
+
+    /* 11. Text Shadow - shadow effect around text */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);       /* Adds a shadow 1px right, 1px down, with 2px blur and 30% opacity black */
+
+}

@@ -1,0 +1,72 @@
+ 
+.box {
+
+    /* 1. Width and Height - defines the size of the content area */
+    width: 300px;                 /* Box will be 300px wide */
+    height: 150px;
+                    /* Box will be 150px tall */
+    max-width: 100%;              /* Box cannot exceed 100% of parent width */
+    min-width: 200px;             /* Box will be at least 200px wide */
+    max-height: 300px;            /* Box height will not exceed 300px */
+    min-height: 100px;            /* Box height will be at least 100px */
+
+
+    /* 2. Box Sizing - controls what is included in width and height */
+    box-sizing: content-box;      /* Only the content is counted (default) */
+    box-sizing: border-box;       /* Content + padding + border are included */
+
+
+    /* 3. Border - defines the outer edge of the box */
+    border: 5px solid black;    /* Border: 5px thickness, solid line, black color */
+    border-width: 5px;            /* Sets border thickness */
+    border-style: solid;          /* Sets border style: solid, dashed, dotted, none, etc. */
+    border-color: #333;         /* Sets border color */
+
+
+    /* 4. Padding - space between content and border (inside box) */
+    padding: 10px 15px 20px 15px; /* Top:10px, Right:15px, Bottom:20px, Left:15px */
+    padding: 20px;                /* 20px padding on all sides */
+    padding: 20px 30px;           /* Top/Bottom: 20px, Left/Right: 30px */
+    padding-top: 10px;            /* Padding above content */
+    padding-right: 15px;          /* Padding to the right of content */
+    padding-bottom: 20px;         /* Padding below content */
+    padding-left: 15px;           /* Padding to the left of content */
+
+
+    /* 5. Margin - space outside the element (between elements) */
+    margin: 10px 15px 20px 15px;  /* Top:10px, Right:15px, Bottom:20px, Left:15px */
+    margin: 20px;                 /* Margin on all sides */
+    margin: 20px 30px;            /* Top/Bottom: 20px, Left/Right: 30px */
+    margin-top: 20px;             /* Space above the element */
+    margin-right: 30px;           /* Space to the right of the element */
+    margin-bottom: 20px;          /* Space below the element */
+    margin-left: 30px;            /* Space to the left of the element */
+    
+
+    /* Centering block element horizontally (requires width set) */
+    margin: auto;                 /* Equal left and right margins → centers the element horizontally */
+    margin-left: auto;            /* Pushes the element as far right as possible */
+    margin-right: auto;           /* Pushes the element as far left as possible */
+
+
+    /* 6. Outline - line drawn outside the border (not part of box model) */
+    outline: 2px dashed red;    /* Outline outside border - not affecting layout */
+    outline-width: 2px;           /* Width of outline */
+    outline-style: dashed;        /* Style of outline (solid, dotted, dashed) */
+    outline-color: red;         /* Color of the outline */
+    outline-offset: 4px;          /* Distance between border and outline */
+
+
+    /* 7. Overflow - what happens when content overflows the box */
+    overflow: visible;            /* Default: content spills out */
+    overflow: hidden;             /* Extra content is clipped and not visible */
+    overflow: scroll;             /* Always shows scrollbars */
+    overflow: auto;               /* Shows scrollbars only when needed */
+
+
+
+    /* 9. Visibility - hides element but keeps space */
+    visibility: visible;          /* Default - element is visible */
+    visibility: hidden;           /* Hides the element but leaves empty space */
+
+}

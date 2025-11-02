@@ -1,0 +1,132 @@
+
+/* 
+color: Sets the text color.
+opacity: Sets transparency level for the entire element (0 = fully transparent, 1 = fully opaque).
+rgba() / hsla(): Allow defining colors with transparency.
+background-color: Applies a solid color to the background.
+background-image: Places an image behind the element's content.
+background-repeat: Controls whether the background image repeats.
+background-position: Sets the starting position of the background image.
+background-size: Defines how background images are scaled.
+background-attachment: Specifies if the background scrolls with content or stays fixed.
+background-clip: Determines the painting area for the background.
+background-origin: Specifies the positioning area for the background image.
+visibility: Shows or hides the element (can preserve layout space).
+cursor: Changes the appearance of the mouse pointer.
+pointer-events: Enables or disables mouse interaction on an element.
+user-select: Controls whether the user can highlight text in the element.
+filter: Applies graphical effects like blur, brightness, contrast, etc.
+mix-blend-mode: Specifies how the content of the element blends with the background.
+backdrop-filter: Applies effects like blur or brightness to the background behind an element.
+*/
+
+
+
+/* ------------------------------------------ */
+/* Colors and Opacity - control color and transparency */
+/* ------------------------------------------ */
+
+.color-opacity-example {
+    color: #3498db;                                           /* Sets text color to blue using hex code */
+    opacity: 0.8;                                               /* Makes entire element 80% visible */
+
+    background-color: rgba(52, 152, 219, 0.5);                /* Blue background with 50% transparency using RGBA */
+    border-color: hsla(210, 100%, 50%, 0.7);                  /* Semi-transparent border using HSLA */
+
+    mix-blend-mode: multiply;                                   /* Blends the element’s background and content with parent */
+    backdrop-filter: blur(4px);                                 /* Blurs the area behind this translucent element */
+}
+
+
+
+/* ------------------------------------------ */
+/* Shadow Effects - box and text shadows */
+/* ------------------------------------------ */
+
+.shadow-effects {
+    /* 5px 5px    -> horizontal and vertical shadow offset (right and down)
+      10px       -> blur radius (how blurry the shadow is)
+      rgba(0,0,0,0.5) -> color of shadow (black with 50% opacity) */
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);                  /* Adds a single soft shadow around the element */
+    box-shadow: 3px 3px 5px gray, -2px -2px 4px lightgray;      /* Adds multiple shadows with different offsets */
+
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);                  /* Adds a soft black shadow behind the text */
+    text-shadow: 1px 1px 2px black, 0 0 5px blue;               /* Adds multiple text shadows for glow effect */
+}
+
+
+
+/* ------------------------------------------ */
+/* Backgrounds - control backgrounds of elements */
+/* ------------------------------------------ */
+
+.background-example {
+    background-color: #f1c40f;                            /* Solid yellow background color */
+    background-image: url('pattern.png');                   /* Loads background image from file */
+    background-repeat: no-repeat;                           /* Prevents background image from repeating */
+    background-position: center;                            /* Centers the background image */
+    background-size: cover;                                 /* Scales image to completely cover the element */
+    background-attachment: fixed;                           /* Background image stays in place during scroll */
+    background-clip: padding-box;                           /* Background is painted only inside the padding box */
+    background-origin: border-box;                          /* Background image starts from the border edge */
+}
+
+
+
+/* ------------------------------------------ */
+/* Visibility and Interaction - visibility, cursor, selection */
+/* ------------------------------------------ */
+
+.visibility-interaction-example {
+    visibility: visible;                                  /* Element is visible (default) */
+    visibility: hidden;                                   /* Hides element, space is still reserved */
+    visibility: collapse;                                 /* Hides element and removes space (for tables only) */
+
+    cursor: pointer;                                      /* Shows a hand pointer on hover */
+    cursor: not-allowed;                                  /* Shows a forbidden sign */
+    cursor: wait;                                         /* Shows a loading spinner */
+
+    pointer-events: auto;                                 /* Element responds to mouse/touch input (default) */
+    pointer-events: none;                                 /* Element does not respond to clicks or hover */
+
+    user-select: none;                                    /* Disables text selection */
+    user-select: text;                                    /* Allows text selection */
+
+    filter: brightness(80%);                              /* Makes element 20% darker */
+    filter: blur(2px);                                    /* Applies a blur effect */
+    filter: contrast(150%);                               /* Increases contrast by 50% */
+    filter: grayscale(100%);                              /* Converts element to grayscale */
+    filter: drop-shadow(4px 4px 6px black);               /* Applies shadow behind images/text (like box-shadow) */
+}
+
+
+
+/* ------------------------------------------ */
+/* Lists and Tables - customize list items and table appearance */
+/* ------------------------------------------ */
+
+.lists-tables {
+    /* Lists */
+    list-style-type: disc;                                /* Solid circle bullet (default) */
+    list-style-type: circle;                              /* Hollow circle bullets */
+    list-style-type: square;                              /* Square bullets */
+    list-style-type: decimal;                             /* Numbered list (1, 2, 3, ...) */
+    list-style-type: none;                                /* Removes all list bullets or numbers */
+    list-style-position: outside;                         /* Markers placed outside the list item box */
+    list-style-position: inside;                          /* Markers placed inside the list item box */
+    list-style-image: url('bullet.png');                  /* Uses custom image as list bullet */
+
+    /* Tables */
+    border-collapse: collapse;                            /* Merges borders of adjacent cells */
+    border-collapse: separate;                            /* Keeps cell borders separate */
+    border-spacing: 10px;                                 /* Adds space between table cells */
+    caption-side: top;                                    /* Places caption above the table */
+    caption-side: bottom;                                 /* Places caption below the table */
+    table-layout: auto;                                   /* Table width depends on content (default) */
+    table-layout: fixed;                                  /* Column widths are fixed and equal */
+    empty-cells: show;                                    /* Displays empty table cells (default) */
+    empty-cells: hide;                                    /* Hides borders of empty table cells */
+
+    border: 1px solid black;                              /* Sets border for table cells */
+    padding: 8px;                                         /* Adds space inside table cells */
+}

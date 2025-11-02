@@ -1,0 +1,101 @@
+ /* ✅ Definition of CSS Flexbox:
+CSS Flexbox (Flexible Box Layout) is a one-dimensional layout system for the web.
+It arranges items in a container along a single axis — either as a row or a column.
+Flexbox allows flexible sizing, alignment, and distribution of space among items.
+
+🔹 Key Points About CSS Flexbox:
+One-Dimensional: Controls layout in either a row (horizontal) or column (vertical) direction.
+Flexible Items: Items can grow, shrink, or stay fixed based on available space.
+Direction Control: Easily change item order and direction with flex properties.
+Alignment & Justification: Powerful controls to align items along main and cross axes.
+Wrapping Support: Items can wrap to new lines if needed.
+Simplifies Layout: Reduces complexity of aligning and distributing space compared to floats and positioning.
+Responsive Friendly: Works well for building responsive designs without complex media queries.
+
+🕒 When to Use CSS Flexbox:
+Simple Layouts: Align items in a row or column with dynamic sizing.
+Navigation Bars: Build menus and toolbars that adapt to screen size.
+Centering Content: Easily center items vertically and horizontally.
+Control Spacing: Distribute free space between or around items.
+Ordering Items: Change visual order without changing HTML.
+Small UI Components: Cards, buttons, and form elements with flexible alignment.
+
+✅ Why to Use CSS Flexbox:
+Simplifies Alignment: Easily manage horizontal and vertical positioning.
+Flexible Sizing: Items automatically grow or shrink based on space.
+Improves Responsiveness: Makes flexible, adaptive UI layouts simple.
+Cleaner Code: Removes need for float hacks and clearfixes.
+Better Browser Support: Supported by all modern browsers.
+Powerful & Intuitive: Provides a comprehensive, easy-to-use layout model.
+*/
+
+
+
+.flex-layout {
+
+    /* 1. Display - activates Flexbox layout */
+    display: flex;                          /* Makes this element a flex container (block-level) */
+    display: inline-flex;                   /* Same as flex, but behaves like an inline element */
+
+    /* 2. Flex Container Properties - control the layout of child items */
+
+    /* Direction of items in the container */
+    flex-direction: row;                    /* Default: items are placed left to right */
+    flex-direction: row-reverse;            /* Items are placed right to left */
+    flex-direction: column;                 /* Items are placed top to bottom */
+    flex-direction: column-reverse;         /* Items are placed bottom to top */
+
+    /* Wrapping behavior of items */
+    flex-wrap: nowrap;                      /* Default: items stay in one line */
+    flex-wrap: wrap;                        /* Items wrap onto multiple lines if needed */
+    flex-wrap: wrap-reverse;                /* Items wrap in reverse direction */
+
+    /* Shorthand for flex-direction and flex-wrap */
+    flex-flow: row wrap;                    /* Items go left to right and wrap to the next line if needed */
+
+    /* Horizontal alignment (main axis) */
+    justify-content: flex-start;            /* Align items to the start (left or top) */
+    justify-content: flex-end;              /* Align items to the end (right or bottom) */
+    justify-content: center;                /* Center items */
+    justify-content: space-between;         /* Equal spacing between items, no space at edges */
+    justify-content: space-around;          /* Equal space around items (half space at ends) */
+    justify-content: space-evenly;          /* Equal space between all items including edges */
+
+    /* Vertical alignment (cross axis) for one line of items */
+    align-items: stretch;                   /* Default: stretch items to fill container height */
+    align-items: flex-start;                /* Align items to top of container */
+    align-items: flex-end;                  /* Align items to bottom of container */
+    align-items: center;                    /* Center items vertically in the container */
+
+    /* Vertical alignment for multiple lines of items (when wrapping is enabled) */
+    align-content: stretch;                 /* Default: stretch lines to fill container */
+    align-content: flex-start;              /* Align all lines to top */
+    align-content: flex-end;                /* Align all lines to bottom */
+    align-content: center;                  /* Center all lines vertically */
+    align-content: space-between;           /* Equal space between lines, no space at top/bottom */
+    align-content: space-around;            /* Equal space above and below each line */
+    align-content: space-evenly;            /* Equal space between all lines including edges */
+
+    /* Spacing between flex items */
+    gap: 10px;                              /* Sets equal spacing between rows and columns */
+    row-gap: 10px;                          /* Vertical gap between rows only */
+    column-gap: 20px;                       /* Horizontal gap between columns only */
+
+    /* 3. Flex Item Properties - applied to individual child items */
+
+    flex-grow: 1;                           /* Item can grow to take available space */
+    flex-shrink: 1;                         /* Item can shrink if space is tight */
+    flex-basis: 100px;                      /* Initial size of item before growing/shrinking */
+
+    flex: 1 1 100px;                        /* Shorthand for grow, shrink, and basis */
+
+    order: 0;                               /* Default order of item (lower = earlier) */
+    order: 1;                               /* Item appears after items with order 0 */
+
+    /* Override vertical alignment for a specific item */
+    align-self: auto;                       /* Use container’s align-items value */
+    align-self: flex-start;                 /* Align item to top */
+    align-self: flex-end;                   /* Align item to bottom */
+    align-self: center;                     /* Center item vertically */
+    align-self: stretch;                    /* Stretch item to fill container height */
+}

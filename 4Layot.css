@@ -1,0 +1,68 @@
+/* --- CSS Layout Properties with Clear Comments --- */
+
+
+
+/* Avoid using float and inline-block together on the same element 
+   because float moves the element out of normal flow, 
+   while inline-block keeps it in line, causing layout issues like gaps or overlaps */
+
+/* Check Display: https://www.w3schools.com/css/tryit.asp?filename=trycss_inline-block_span1 */
+
+
+.layout-box {
+
+    /* 1. Display - defines how the element is displayed */
+    display: block;              /* Default display for divs; starts on a new line and takes full width */
+    display: inline;             /* Flows with text (size depends on content), width and height don’t apply */
+    display: inline-block;       /* Flows with text but allows setting width and height */
+    display: none;               /* Hides the element from layout and view */
+    display: flex;               /* Enables flexbox layout (one-dimensional layout) */
+    display: grid;               /* Enables grid layout (two-dimensional layout) */
+
+    /* 2. Position - defines how the element is positioned */
+    position: static;            /* Default position (normal flow of the document) */
+    position: relative;          /* Positioned relative to its normal position */
+    position: absolute;          /* Positioned relative to the nearest positioned ancestor */
+    position: fixed;             /* Positioned relative to the viewport (stays in place on scroll) */
+    position: sticky;            /* Acts relative until scroll threshold is met, then sticks */
+
+    /* 3. Top, Right, Bottom, Left - used with positioned elements */
+    top: 10px;                   /* Moves element 10px down from top edge (if positioned) */
+    right: 20px;                 /* Moves element 20px left from right edge */
+    bottom: 10px;                /* Moves element 10px up from bottom edge */
+    left: 20px;                  /* Moves element 20px right from left edge */
+
+    /* 4. Float - pushes elements to left or right */
+    /* float: left;                 Floats element to the left */
+    /* float: right;                Floats element to the right */
+    float: none;                 /* Default, no float */
+
+    /* 5. Clear - clears floated elements */
+    clear: left;                 /* No floating elements allowed on the left */
+    clear: right;                /* No floating elements allowed on the right */
+    clear: both;                 /* No floating elements allowed on either side */
+    clear: none;                 /* Default, allows floating elements */
+
+    /* 6. Z-Index - controls stack order of elements */
+    /* If two elements overlap, the one with higher z-index (e.g., 2) appears on top of the one with lower z-index (e.g., 1) */
+    /* If two elements have same z index, then elment which comes later in the html will be appeared on top */
+    z-index: 1;                  /* Higher value brings element on top of others */
+    z-index: 9999;               /* Very high priority in stacking context */
+    z-index: -1;                 /* Places element behind others */
+
+    /* 7. Overflow - handles content that overflows the element box */
+    overflow: visible;           /* Default: content can overflow and be visible outside the box */
+    overflow: hidden;            /* The overflow is clipped, and the rest of the content will be invisible */
+    overflow: scroll;            /* AThe overflow is clipped, and a scrollbar is added to see the rest of the content */
+    overflow: auto;              /* Adds scrollbars only when needed */
+
+    /* 8. Overflow-X and Overflow-Y - control horizontal/vertical overflow */
+    overflow-x: auto;            /* Scrolls horizontally if needed */
+    overflow-y: hidden;          /* Hides vertical overflow */
+
+    /* 9. Visibility - controls if the element is visible */
+    visibility: visible;         /* Default: element is visible */
+    visibility: hidden;          /* Element is invisible but still takes space */
+}
+
+
